@@ -9,5 +9,8 @@ Version 1 collects customer information, rental type, hourly rate, and rental du
 ## Version 2
 Version 2 adds decision-making using `if`, `elif`, and `else` to classify the rental duration as short, medium, or long.
 
+## Version 3
+Version 3 adds while and for loops to process multiple rentals
+
 ## Author
 Wyatt Karnes
